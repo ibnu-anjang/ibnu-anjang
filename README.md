@@ -95,4 +95,4 @@ Hi there, I'm Ibnu 👋
 
 I'm available for freelance work. Let's build something together!
 
-📌 **[Freelancer Profile →](https://www.freelancer.com/u/ibnuzy)**
+//📌 **[Freelancer Profile →](https://www.freelancer.com/u/ibnuzy)**//
