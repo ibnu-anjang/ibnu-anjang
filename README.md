@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ibnuportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ibnuportfolio.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://ibnuportofolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-ibnuportofolio.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:ibnumaulidi08@gmail.com"><img src="https://img.shields.io/badge/Email-ibnumaulidi08%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/badge/Status-Open_for_Contract_Projects-10B981?style=for-the-badge" alt="Open for Contract Projects" />
 </p>
@@ -75,6 +75,6 @@ I build practical, production-minded software across **Web**, **Mobile**, and **
 
 Looking for a developer to build a **web platform**, **cross-platform mobile app**, or **containerized deployment**? Let's collaborate:
 
-- **Portfolio:** [ibnuportfolio.vercel.app](https://ibnuportfolio.vercel.app)
+- **Portfolio:** [ibnuportofolio.vercel.app](https://ibnuportofolio.vercel.app)
 - **Email:** [ibnumaulidi08@gmail.com](mailto:ibnumaulidi08@gmail.com)
 - **GitHub:** [@ibnu-anjang](https://github.com/ibnu-anjang)
